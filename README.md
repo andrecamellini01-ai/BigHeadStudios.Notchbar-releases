@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-2.1.0-17161A?style=flat-square">
+  <img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-2.2.0-17161A?style=flat-square">
   <img alt="macOS 13 ou mais novo" src="https://img.shields.io/badge/macOS-13%2B-17161A?style=flat-square">
   <img alt="Apple Silicon e Intel" src="https://img.shields.io/badge/Apple_Silicon_%2B_Intel-universal-17161A?style=flat-square">
   <img alt="Teste grátis de 48 horas" src="https://img.shields.io/badge/teste-48h_grátis-17161A?style=flat-square">
@@ -34,22 +34,27 @@
 ---
 
 <!-- NEWS:START -->
-## Novidades da 2.1.0
+## Novidades da 2.2.0
 
-Compra sem comprovante: pagou, liberou.
+Interface nova, com a opção de Liquid Glass.
 
 #### Novidades
-- **Pix automático pelo Mercado Pago.** Cada compra tem o seu próprio QR. Assim que o pagamento é aprovado, a licença entra sozinha no app, sem mandar comprovante e sem esperar conferência.
-- **Cartão de crédito.** Na tela do Pix, escolha pagar com cartão: o pagamento abre no site do Mercado Pago, e os dados do cartão nunca passam pelo Notchbar.
+- **Barra de seções.** Início, Música, Som, Hoje, Tempo, Agentes e Prateleira ficam numa barra embaixo da bandeja, no lugar da meia roda. Clique, ou role em cima dela para trocar.
+- **Início.** Hora, data e atalhos para o que está acontecendo: a música, a próxima reunião, o timer, os agentes. Entra no lugar de “Em branco”.
+- **Liquid Glass na bandeja.** Em Configurações › Aparência, a bandeja vira vidro e você escolhe a transparência, de Fosco a Transparente, com uma prévia que muda na hora. Vem desligado e precisa do macOS 26 ou mais novo.
+- **Configurações refeitas.** Páginas no padrão dos Ajustes do Sistema, no claro e no escuro, com a licença sempre à vista.
+- **Player maior.** Capa e título em destaque e botões mais fáceis de acertar. Em Som, as saídas de áudio ficam ao lado do equalizador.
+- **Movimento.** As seções deslizam para o lado da aba escolhida, a capa nova entra pelo lado do botão e as cores se espalham a partir dela. Com Reduzir Movimento ligado, tudo vira uma transição simples.
 
 #### Correções
-- Continuar ou cancelar na tela de e-mail não cria mais um pedido repetido.
+- A navegação não cobre mais o texto da seção.
+- Em Configurações › Mídia, o texto não entra mais por baixo da barra lateral, e a janela tem um tamanho mínimo.
+- Letras pequenas demais e textos com pouco contraste sobre capas claras ficaram legíveis.
 
 #### Notas
-- Se o Mercado Pago estiver fora do ar, a compra continua pelo Pix com comprovante, como antes.
-- Nada muda nas licenças já ativas: quem já comprou recebe esta versão.
+- Nada muda na licença, nas permissões nem no que você já configurou. Quem já comprou recebe esta versão.
 
-<sub>[Notas completas](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.1.0.md) · [Todas as versões](#todas-as-versões)</sub>
+<sub>[Notas completas](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.2.0.md) · [Todas as versões](#todas-as-versões)</sub>
 <!-- NEWS:END -->
 
 ## Escondido no notch. Vivo quando você precisa.
@@ -66,7 +71,7 @@ Deixou o agente trabalhando e foi fazer outra coisa? Quando o **Claude Code** pe
 
 - **Trabalhando:** uma pílula com o projeto ao lado da câmera (com música, a capa fica à esquerda). Clique e volta para a aba certa do Terminal ou do iTerm — ou para o VS Code, o Cursor, o Warp, o Ghostty.
 - **Pronto, erro ou esperando você:** o notch abre com o fim da resposta e fica compacto até você olhar.
-- **Seção Agentes** na meia roda: todas as sessões, o que cada uma está fazendo e os pedidos pendentes.
+- **Seção Agentes** na bandeja: todas as sessões, o que cada uma está fazendo e os pedidos pendentes.
 - **Como liga:** Configurações › Agentes › **Instalar**. O Notchbar acrescenta só as linhas dele no `~/.claude/settings.json` (com backup) e tira só elas ao desinstalar. Nada sai do Mac.
 
 ## Tempo, limites, AirPods e capturas
@@ -83,13 +88,17 @@ Deixou o agente trabalhando e foi fazer outra coisa? Quando o **Claude Code** pe
 - **Som:** troque a saída (AirPods, monitor, caixa) na bandeja; **Que música é essa?** (Shazam); letra com **karaokê** e **tradução**; **equalizador** do sistema (beta).
 - **Próximas 3:** passe o mouse no notch e veja as próximas reuniões do dia numa linha.
 
-## A bandeja: uma meia roda de seções
+## A bandeja: uma barra de seções
 
-Na borda esquerda da bandeja mora uma **meia roda**. Recolhida, é só uma coluna de pontos. **Passe o mouse por cima** e ela entra com os ícones das seções; **role** (trackpad ou roda do mouse) para girar, ou clique no ícone. Enquanto ela está aberta, o resto da bandeja recua num fade — a roda é o destaque.
+Embaixo da bandeja fica a **barra de seções**: a atual com o nome, as outras só com o ícone. **Clique** numa delas, ou **role** (trackpad ou roda do mouse) em cima da barra. À direita ficam a licença, a limpeza do teclado e as Configurações.
+
+<p align="center">
+  <img src="assets/tray.jpg" width="880" alt="Bandeja aberta em Início, Música, Hoje e Som, com a barra de seções embaixo">
+</p>
 
 | Seção | O que mostra |
 |---|---|
-| **Em branco** | nada: a bandeja mais baixa, só com os ícones de configuração |
+| **Início** | hora, data e atalhos para o que está acontecendo: música, reunião, timer, agentes |
 | **Música** | o player — e, no canto superior esquerdo, a pílula **Reprodução · Letra · Fila** |
 | **Som** | saídas de áudio, equalizador e “Que música é essa?” |
 | **Hoje** | a agenda do dia, com a próxima reunião em destaque (aparece com a Agenda ligada) |
@@ -97,10 +106,12 @@ Na borda esquerda da bandeja mora uma **meia roda**. Recolhida, é só uma colun
 | **Agentes** | as sessões do Claude Code e os pedidos pendentes (aparece com Agentes ligado) |
 | **Prateleira** | arquivos guardados — e **Copiados**, o histórico da área de transferência |
 
-A roda tem sempre o mesmo tamanho e o mesmo lugar, em qualquer Mac: trocar de seção cresce ou encolhe a bandeja para baixo, sem mexer nela.
+## Liquid Glass, se você quiser
+
+Em Configurações › **Aparência**, a bandeja vira vidro e mostra o que está atrás dela. Você escolhe a transparência, de **Fosco** a **Transparente**, e a prévia muda na hora. Vem desligado e precisa do macOS 26 ou mais novo.
 
 <p align="center">
-  <img src="assets/dial.png" width="640" alt="Bandeja aberta com a meia roda de seções à esquerda: Em branco, Música (selecionada) e Hoje; o player recua num fade">
+  <img src="assets/settings.jpg" width="880" alt="Configurações do Notchbar: a página Aparência com o Liquid Glass e a transparência, no claro, e a página Sistema, no escuro">
 </p>
 
 ## Dynamic Island no Mac
@@ -124,10 +135,6 @@ Se aparece na Central de Controle do macOS, aparece no Notchbar.
 
 **−10 s** e **+10 s** ao lado de faixa anterior e próxima — no Spotify, no Música, num podcast ou num vídeo do YouTube no navegador. Toques seguidos somam (3 toques = 30 s). Se o player não deixa pular (uma transmissão ao vivo, por exemplo), os botões ficam apagados.
 
-<p align="center">
-  <img src="assets/controls.png" width="760" alt="Bandeja aberta com um vídeo do YouTube no Chrome: botões −10 s, faixa anterior, play/pause, próxima faixa e +10 s">
-</p>
-
 ## Letra sincronizada
 
 Aba **Letra** na bandeja: a linha que está tocando fica em destaque e a letra rola no tempo da música. **Clique numa linha** para pular até ela. Sem letra sincronizada para a faixa, aparece a letra simples.
@@ -148,7 +155,7 @@ Volume do app, fila, curtir, aleatório/repetir e fonte fixa usam a permissão d
 |---|---|
 | Scroll **horizontal** sobre o notch | avança / volta 5 s |
 | Scroll **vertical** sobre o notch | volume do Mac |
-| Scroll sobre a **meia roda** (mouse em cima dela) | gira entre as seções |
+| Scroll sobre a **barra de seções** | troca de seção |
 | Scroll na seção **Tempo** (parado) | escolhe os minutos do timer |
 | Arrastar arquivo, texto ou link até o notch | guarda na Prateleira |
 | **Duplo clique** na capa | próxima faixa |
@@ -179,10 +186,6 @@ Ligue em Configurações › **Agenda** e escolha os calendários. Na antecedên
 
 - **Hoje:** a seção da bandeja com o dia inteiro — o que já passou recua, uma linha **“agora”** separa o passado do que vem (a lista abre rolada até ela), a próxima fica destacada, com **Entrar / Abrir / Mapas** em cada linha e o atalho para o app Calendário.
 
-<p align="center">
-  <img src="assets/today.png" width="640" alt="Seção Hoje: dois eventos terminados apagados, a linha agora às 09:52 e a próxima reunião destacada com o botão Entrar">
-</p>
-
 - **⌃⌥J** entra na próxima reunião com link (ou abre Hoje).
 - **Calendários do Mac:** tudo o que está em Contas da Internet (iCloud, Google, Exchange, Outlook…), via a permissão de Calendários — só leitura.
 - **Google direto, se quiser:** Configurações › Agenda › **Conectar Google** — login na página do Google, sem colocar a conta no macOS. Os calendários do Google aparecem junto com os do Mac. (Enquanto o app está em verificação no Google, a conexão é liberada por e-mail de teste; os calendários do Mac funcionam para todo mundo.)
@@ -202,7 +205,7 @@ Tudo liga e desliga em Configurações › **Sistema**. No HUD, play/pause e a l
 
 ## Nada atrás do notch
 
-Nenhum botão, texto ou capa fica escondido atrás da câmera: tudo vive dos lados e abaixo do notch. As configurações ficam no canto superior esquerdo da bandeja aberta — uma janela com barra lateral e uma **prévia do notch** no topo de cada página, que acompanha o que você muda. A página **Permissões** mostra o estado de cada uma e o botão certo; **Acessibilidade** segue os Ajustes do macOS (reduzir movimento, aumentar contraste, reduzir transparência, VoiceOver).
+Nenhum botão, texto ou capa fica escondido atrás da câmera: tudo vive dos lados e abaixo do notch. As configurações ficam na engrenagem embaixo, à direita, na bandeja aberta — uma janela com barra lateral e, nas páginas dos recursos, uma **prévia do notch** que acompanha o que você muda. A página **Permissões** mostra o estado de cada uma e o botão certo; **Acessibilidade** segue os Ajustes do macOS (reduzir movimento, aumentar contraste, reduzir transparência, VoiceOver).
 
 Em monitor externo ou num Mac sem notch, aparece um notch virtual — completo ou **minimizado** (só um sinalzinho que cresce ao passar o mouse); dá para desligar.
 
@@ -225,14 +228,14 @@ O Notchbar é distribuído fora da App Store. O macOS pede que você aprove uma 
 
 | | Teste | Vitalícia |
 |---|:---:|:---:|
-| **Preço** | grátis | **R$ 10** — pagamento único, por Pix |
+| **Preço** | grátis | **R$ 10** — pagamento único, por Pix ou cartão |
 | **Duração** | 48 horas | para sempre |
 | **Todos os recursos** | ✓ | ✓ |
 | **Atualizações (inclui a 2.0)** | — | ✓ |
 | **Macs** | 1 | até 2 |
 | **Funciona offline** | ✓ | ✓ (confirma online na ativação) |
 
-**A compra é dentro do app, por Pix** (Notchbar 2.0.1+): baixe, abra Configurações › Licença › **Comprar — R$ 10**, informe seu e-mail, pague o QR no app do seu banco e anexe o comprovante. Assim que conferirmos (normalmente em poucas horas), a licença **ativa sozinha** — não precisa colar nada. Para o segundo Mac, a mesma key fica em Licença.
+**A compra começa dentro do app:** baixe, abra Configurações › Licença › **Comprar — R$ 10**, informe seu e-mail e pague o QR do Pix no app do seu banco, ou escolha cartão e pague no site do Mercado Pago. Assim que o pagamento é aprovado, a licença **ativa sozinha** — não precisa mandar comprovante nem colar nada. Para o segundo Mac, a mesma key fica em Licença.
 
 Já tem uma key (NB1 ou NB2)? Licença › cole › **Ativar** (precisa de internet nessa hora).
 
@@ -257,12 +260,13 @@ Já tem uma key (NB1 ou NB2)? Licença › cole › **Ativar** (precisa de inter
 
 ## Todas as versões
 
-Cada versão continua disponível para download, com as suas notas. O app avisa sozinho quando sai uma nova (ícone verde no canto da bandeja) e se atualiza por dentro, conferindo a integridade do download.
+Cada versão continua disponível para download, com as suas notas. O app avisa sozinho quando sai uma nova (ícone verde embaixo, à direita, na bandeja) e se atualiza por dentro, conferindo a integridade do download.
 
 <!-- VERSIONS:START -->
 | Versão | Data | Download | Notas | SHA-256 |
 |---|---|---|---|---|
-| **2.1.0** **(atual)** | 21/12/2026 | [Notchbar-2.1.0.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.1.0.dmg) | [v2.1.0](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.1.0.md) | `656fc0b5e9d5…` |
+| **2.2.0** **(atual)** | 22/12/2026 | [Notchbar-2.2.0.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.2.0.dmg) | [v2.2.0](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.2.0.md) | `0bac3bc3a4d7…` |
+| **2.1.0** | 21/12/2026 | [Notchbar-2.1.0.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.1.0.dmg) | [v2.1.0](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.1.0.md) | `656fc0b5e9d5…` |
 | **2.0.7** | 31/10/2026 | [Notchbar-2.0.7.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.0.7.dmg) | [v2.0.7](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.0.7.md) | `6b3712b50299…` |
 | **2.0.6** | 31/10/2026 | [Notchbar-2.0.6.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.0.6.dmg) | [v2.0.6](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.0.6.md) | `be6cc8da1981…` |
 | **2.0.5** | 31/10/2026 | [Notchbar-2.0.5.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.0.5.dmg) | [v2.0.5](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.0.5.md) | `5f868c38c3dd…` |
