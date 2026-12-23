@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-2.2.0-17161A?style=flat-square">
+  <img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-2.3.0-17161A?style=flat-square">
   <img alt="macOS 13 ou mais novo" src="https://img.shields.io/badge/macOS-13%2B-17161A?style=flat-square">
   <img alt="Apple Silicon e Intel" src="https://img.shields.io/badge/Apple_Silicon_%2B_Intel-universal-17161A?style=flat-square">
   <img alt="Teste grátis de 48 horas" src="https://img.shields.io/badge/teste-48h_grátis-17161A?style=flat-square">
@@ -34,27 +34,25 @@
 ---
 
 <!-- NEWS:START -->
-## Novidades da 2.2.0
+## Novidades da 2.3.0
 
-Interface nova, com a opção de Liquid Glass.
+Um volume para cada aplicativo, direto no notch.
 
 #### Novidades
-- **Barra de seções.** Início, Música, Som, Hoje, Tempo, Agentes e Prateleira ficam numa barra embaixo da bandeja, no lugar da meia roda. Clique, ou role em cima dela para trocar.
-- **Início.** Hora, data e atalhos para o que está acontecendo: a música, a próxima reunião, o timer, os agentes. Entra no lugar de “Em branco”.
-- **Liquid Glass na bandeja.** Em Configurações › Aparência, a bandeja vira vidro e você escolhe a transparência, de Fosco a Transparente, com uma prévia que muda na hora. Vem desligado e precisa do macOS 26 ou mais novo.
-- **Configurações refeitas.** Páginas no padrão dos Ajustes do Sistema, no claro e no escuro, com a licença sempre à vista.
-- **Player maior.** Capa e título em destaque e botões mais fáceis de acertar. Em Som, as saídas de áudio ficam ao lado do equalizador.
-- **Movimento.** As seções deslizam para o lado da aba escolhida, a capa nova entra pelo lado do botão e as cores se espalham a partir dela. Com Reduzir Movimento ligado, tudo vira uma transição simples.
+- **Mixer de som.** A seção Som abre com um fader para o volume geral, um para os alertas do macOS e um para cada aplicativo que tocar, com porcentagem e botão de mudo. Dois cliques no fader voltam a 100%, e o volume de cada aplicativo fica guardado. Precisa do macOS 14.2 ou mais novo.
+- **Mixer · Equalizador.** O equalizador continua na mesma seção, na aba ao lado. Os dois funcionam juntos.
 
 #### Correções
-- A navegação não cobre mais o texto da seção.
-- Em Configurações › Mídia, o texto não entra mais por baixo da barra lateral, e a janela tem um tamanho mínimo.
-- Letras pequenas demais e textos com pouco contraste sobre capas claras ficaram legíveis.
+- Com um agente trabalhando, clicar no notch volta a abrir a bandeja.
+- Em fones e placas de som com microfone no mesmo aparelho, o equalizador usa só o som do Mac, nunca o microfone.
+- Saídas mono tocam os dois lados da música.
 
 #### Notas
-- Nada muda na licença, nas permissões nem no que você já configurou. Quem já comprou recebe esta versão.
+- Na primeira vez que você mexer no volume de um aplicativo, o macOS pede a permissão “Gravação de Áudio”. Nada é gravado nem sai do Mac.
+- Ao sair do Notchbar, todos os aplicativos voltam a 100%. Os volumes guardados voltam quando ele abre.
+- Nada muda na licença. Quem já comprou recebe esta versão.
 
-<sub>[Notas completas](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.2.0.md) · [Todas as versões](#todas-as-versões)</sub>
+<sub>[Notas completas](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.3.0.md) · [Todas as versões](#todas-as-versões)</sub>
 <!-- NEWS:END -->
 
 ## Escondido no notch. Vivo quando você precisa.
@@ -85,7 +83,7 @@ Deixou o agente trabalhando e foi fazer outra coisa? Quando o **Claude Code** pe
 - **Limite do Claude:** com o [Limitbar](https://github.com/andrecamellini01-ai/BigHeadStudios.Limitbar-releases), o notch mostra quando o limite aperta, conta até liberar e avisa “Sessão liberada”.
 - **Capturas e downloads** caem sozinhos na **Prateleira** (a captura aparece no notch para você arrastar direto para o Slack ou o e-mail); downloads com anel de progresso.
 - **Copiados:** o que você copiou, para copiar de novo — só na memória, ignorando senhas.
-- **Som:** troque a saída (AirPods, monitor, caixa) na bandeja; **Que música é essa?** (Shazam); letra com **karaokê** e **tradução**; **equalizador** do sistema (beta).
+- **Som:** um **volume para cada aplicativo** no Mixer (macOS 14.2+); troque a saída (AirPods, monitor, caixa) na bandeja; **Que música é essa?** (Shazam); letra com **karaokê** e **tradução**; **equalizador** do sistema (beta).
 - **Próximas 3:** passe o mouse no notch e veja as próximas reuniões do dia numa linha.
 
 ## A bandeja: uma barra de seções
@@ -100,7 +98,7 @@ Embaixo da bandeja fica a **barra de seções**: a atual com o nome, as outras s
 |---|---|
 | **Início** | hora, data e atalhos para o que está acontecendo: música, reunião, timer, agentes |
 | **Música** | o player — e, no canto superior esquerdo, a pílula **Reprodução · Letra · Fila** |
-| **Som** | saídas de áudio, equalizador e “Que música é essa?” |
+| **Som** | mixer com um volume por aplicativo, equalizador, saídas de áudio e “Que música é essa?” |
 | **Hoje** | a agenda do dia, com a próxima reunião em destaque (aparece com a Agenda ligada) |
 | **Tempo** | timer, cronômetro e Pomodoro; câmera e microfone em uso |
 | **Agentes** | as sessões do Claude Code e os pedidos pendentes (aparece com Agentes ligado) |
@@ -252,7 +250,7 @@ Já tem uma key (NB1 ou NB2)? Licença › cole › **Ativar** (precisa de inter
 | **Calendários** (acesso total — o único que o macOS 14+ oferece para ler eventos) | lembrete da próxima reunião, Entrar e a seção Hoje; **só leitura** | sem a Agenda (ou só com o Google direto) |
 | **Google** (login na página do Google, opcional) | ler os seus calendários do Google sem passar pelo macOS; **só leitura**, token no Keychain, Desconectar revoga | os calendários do Mac continuam |
 | **Microfone** | só no “Que música é essa?” (Shazam), quando você pede | sem o Shazam |
-| **Gravação de áudio** (macOS 14.2+) | só no equalizador e nas barras que seguem o som — nada é gravado | sem equalizador |
+| **Gravação de áudio** (macOS 14.2+) | só no mixer por aplicativo, no equalizador e nas barras que seguem o som — nada é gravado | sem mixer por aplicativo e sem equalizador |
 | **Pastas** (Mesa, Downloads) | capturas e downloads entrando sozinhos na Prateleira | a Prateleira continua por arrastar |
 | **Claude Code** (sem permissão do macOS) | Configurações › Agentes › Instalar: um script local e as linhas do Notchbar no `~/.claude/settings.json` | sem os agentes no notch |
 
@@ -265,7 +263,8 @@ Cada versão continua disponível para download, com as suas notas. O app avisa 
 <!-- VERSIONS:START -->
 | Versão | Data | Download | Notas | SHA-256 |
 |---|---|---|---|---|
-| **2.2.0** **(atual)** | 22/12/2026 | [Notchbar-2.2.0.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.2.0.dmg) | [v2.2.0](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.2.0.md) | `0bac3bc3a4d7…` |
+| **2.3.0** **(atual)** | 23/12/2026 | [Notchbar-2.3.0.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.3.0.dmg) | [v2.3.0](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.3.0.md) | `67754e08a584…` |
+| **2.2.0** | 22/12/2026 | [Notchbar-2.2.0.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.2.0.dmg) | [v2.2.0](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.2.0.md) | `0bac3bc3a4d7…` |
 | **2.1.0** | 21/12/2026 | [Notchbar-2.1.0.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.1.0.dmg) | [v2.1.0](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.1.0.md) | `656fc0b5e9d5…` |
 | **2.0.7** | 31/10/2026 | [Notchbar-2.0.7.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.0.7.dmg) | [v2.0.7](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.0.7.md) | `6b3712b50299…` |
 | **2.0.6** | 31/10/2026 | [Notchbar-2.0.6.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.0.6.dmg) | [v2.0.6](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.0.6.md) | `be6cc8da1981…` |
