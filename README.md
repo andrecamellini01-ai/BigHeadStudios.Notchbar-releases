@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Seu notch, vivo.</b><br>
-  A música do Mac a um passar de mouse, o HUD do Mac no lugar do quadrado cinza, a próxima reunião com botão Entrar — e, na 2.0, o <b>Claude Code pedindo permissão</b>: você aprova ali mesmo.<br>
+  A música do Mac a um passar de mouse, volume e brilho no lugar do quadrado cinza, a próxima reunião com botão Entrar e <b>as notas dela no fim</b>, e o <b>Claude Code pedindo permissão</b>: você aprova ali mesmo.<br>
   Spotify, Música, YouTube no navegador · letra com karaokê e tradução · Meet, Zoom e Teams na hora · timer e Pomodoro · limite do Claude · capturas e downloads · AirPods com três anéis.
 </p>
 
@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-2.4.0-17161A?style=flat-square">
+  <img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-2.5.0-17161A?style=flat-square">
   <img alt="macOS 13 ou mais novo" src="https://img.shields.io/badge/macOS-13%2B-17161A?style=flat-square">
   <img alt="Apple Silicon e Intel" src="https://img.shields.io/badge/Apple_Silicon_%2B_Intel-universal-17161A?style=flat-square">
   <img alt="Teste grátis de 48 horas" src="https://img.shields.io/badge/teste-48h_grátis-17161A?style=flat-square">
@@ -34,31 +34,36 @@
 ---
 
 <!-- NEWS:START -->
-## Novidades da 2.4.0
+## Novidades da 2.5.0
 
-Um assistente de reunião no notch, e um tour de 1 minuto para começar.
+O que você conecta encaixa no notch, e volume e brilho respondem em qualquer teclado.
 
 #### Novidades
-- **Assistente de reunião.** Clique em Começar a anotar e o Notchbar escreve a conversa ao vivo, separando você dos outros. Funciona com Zoom, Meet, Teams, FaceTime, WhatsApp e qualquer chamada que toque no Mac, e também com todos na mesma sala. Precisa do macOS 26 ou mais novo.
-- **Converse com a reunião.** Pergunte o que alguém falou, ou use O que perdi?, O que ficou pra mim? e O que foi decidido?. A resposta vem com as frases de onde saiu.
-- **Notas prontas no fim.** Resumo, decisões, tarefas com dono e prazo, e o que ficou em aberto. Dá para copiar, renomear, guardar na Prateleira e voltar a elas depois.
-- **A novidade, passo a passo.** Quem atualiza recebe um convite no notch: quatro passos com uma reunião de exemplo que anda sozinha, sem ouvir nada. Para ver de novo: Configurações › Geral › Novidade da versão 2.4.
-- **Tour de 1 minuto.** Na primeira abertura, o próprio notch mostra os gestos, e você escolhe o que aparece nele. Para ver de novo: Configurações › Geral › Fazer o tour.
+- **Cada aparelho chega do seu jeito.** O carregador encaixa pela lateral, e a luz enche a borda até a carga. O fone fecha dos dois lados. Teclado, mouse, trackpad, controle, alto-falante, celular, tablet e relógio sobem, fazem o gesto deles e o notch recebe. Junto vem o aviso, com o nome e a carga.
+- **Mais aparelhos.** Além do Bluetooth, o notch avisa teclado, mouse e controle no cabo, celular e tablet no USB, e fone com fio.
+- **O som vibra, a luz acende.** No volume, a barra ondula como uma corda, mais alta quanto mais alto o som. No brilho, uma luz corre por dentro dela. No limite, a ponta estica e volta.
+- **Volume e brilho com a bandeja aberta e em tela cheia.** Com a bandeja aberta, a resposta aparece na faixa de cima. Num app em tela cheia, ela desce do topo e volta.
+- **Veja cada chegada quando quiser.** Configurações › Sistema › Como cada um chega.
+- **Novidades, passo a passo.** Quem atualiza recebe um convite no notch, e quem pulou uma versão vê também o que perdeu. Para ver de novo: Configurações › Geral › Novidades.
 
 #### Correções
-- Trocar para uma seção mais baixa não fecha mais a bandeja.
-- Rolar em cima da barra passa por todas as seções, sem precisar mexer o mouse.
-- O aviso de microfone em uso mostra o app certo também quando a chamada é no Safari.
-- Configurações › Sobre e Permissões dizem exatamente o que cada função lê e o que sai do Mac.
+- As teclas de brilho de teclados Logitech e de PC respondem no notch. Antes aparecia o aviso do Mac.
+- O brilho muda na tela onde está o mouse, como no macOS, e não só na do MacBook.
+- As teclas voltam sozinhas para o notch depois de atualizar o app ou de o Mac acordar. Se o macOS deixar de valer a permissão, um aviso diz e traz o botão que resolve.
+- Monitor ou TV que não deixa o Mac mudar o volume mostra “Fixo”, no lugar de uma barra que não anda.
+- Tirar o carregador com pouca bateria mostra um aviso só, com o que resta.
+- A borda dos avisos cresce inteira. Antes uma linha fina ficava para trás por um instante.
+- Avisos, volume, brilho e bandeja recolhem inteiros para dentro do notch, no mesmo ritmo. Antes ficavam transparentes no caminho.
+- No macOS 13, os ícones da bateria, do Limite do Claude e da Acessibilidade voltaram a aparecer.
 
 #### Notas
-- O assistente só ouve quando você manda. Nada é gravado: o som vira texto no próprio Mac, e o texto fica nele até você apagar. Avise quem está na conversa.
-- Quando várias pessoas falam na chamada, todas aparecem como Reunião. Clique no nome para dizer quem falou.
-- O resumo e as respostas usam a Apple Intelligence e podem errar. Sem ela, a conversa e as tarefas continuam saindo.
-- Conversa em outro idioma: o macOS baixa o ditado dele uma vez, em Configurações › Reunião.
+- Com o cursor num campo de senha, o macOS não mostra as teclas a nenhum app. Nessa hora o aviso é o do Mac.
+- A carga aparece nos aparelhos em que o macOS a conhece, como AirPods, Beats e os acessórios da Apple. Nos outros aparece um ✓.
+- O Notchbar lê só o nome, o tipo e a carga do que se conecta. Nada é enviado, e ele não vê o que você digita.
+- Com Reduzir Movimento ligado, tudo aparece pronto, sem cena.
 - Nada muda na licença. Quem já comprou recebe esta versão.
 
-<sub>[Notas completas](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.4.0.md) · [Todas as versões](#todas-as-versões)</sub>
+<sub>[Notas completas](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.5.0.md) · [Todas as versões](#todas-as-versões)</sub>
 <!-- NEWS:END -->
 
 ## Escondido no notch. Vivo quando você precisa.
@@ -106,6 +111,7 @@ Embaixo da bandeja fica a **barra de seções**: a atual com o nome, as outras s
 | **Música** | o player — e, no canto superior esquerdo, a pílula **Reprodução · Letra · Fila** |
 | **Som** | mixer com um volume por aplicativo, equalizador, saídas de áudio e “Que música é essa?” |
 | **Hoje** | a agenda do dia, com a próxima reunião em destaque (aparece com a Agenda ligada) |
+| **Reunião** | o assistente: começar a anotar, as falas ao vivo, perguntas e as notas (macOS 26 ou mais novo) |
 | **Tempo** | timer, cronômetro e Pomodoro; câmera e microfone em uso |
 | **Agentes** | as sessões do Claude Code e os pedidos pendentes (aparece com Agentes ligado) |
 | **Prateleira** | arquivos guardados — e **Copiados**, o histórico da área de transferência |
@@ -174,6 +180,7 @@ Volume do app, fila, curtir, aleatório/repetir e fonte fixa usam a permissão d
 | ⌃⌥→ · ⌃⌥← | +10 s · −10 s |
 | ⌃⌥N | abre / fecha a bandeja |
 | ⌃⌥J | entra na próxima reunião (ou abre Hoje) |
+| ⌃⌥R | começa a anotar a reunião · encerra |
 | ⌃⌥K | limpeza do teclado (trava as teclas por um tempo) |
 | ⌃⌥T · ⌃⌥P | timer (começa/pausa) · Pomodoro |
 | ⌃⌥Y · ⌃⌥X | permite · nega o pedido do agente (só existem enquanto há um pedido) |
@@ -194,18 +201,31 @@ Ligue em Configurações › **Agenda** e escolha os calendários. Na antecedên
 - **Calendários do Mac:** tudo o que está em Contas da Internet (iCloud, Google, Exchange, Outlook…), via a permissão de Calendários — só leitura.
 - **Google direto, se quiser:** Configurações › Agenda › **Conectar Google** — login na página do Google, sem colocar a conta no macOS. Os calendários do Google aparecem junto com os do Mac. (Enquanto o app está em verificação no Google, a conexão é liberada por e-mail de teste; os calendários do Mac funcionam para todo mundo.)
 
-O Notchbar **nunca cria, altera, remove nem responde** eventos. Os eventos ficam só na memória do app, enquanto ele roda; nada é gravado nem enviado. Detalhes em [Privacidade](#privacidade).
+O Notchbar **nunca cria, altera, remove nem responde** eventos. Os eventos ficam só na memória do app, enquanto ele roda, e nada é enviado. A única exceção é a reunião que você manda anotar: o título e os convidados ficam nas notas, no seu Mac. Detalhes em [Privacidade](#privacidade).
+
+## Um assistente que anota a reunião
+
+Clique em **Começar a anotar** e o Notchbar escreve a conversa ao vivo, separando você dos outros. Funciona com Zoom, Meet, Teams, FaceTime, WhatsApp e qualquer chamada que toque no Mac, e também com todos na mesma sala.
+
+<p align="center">
+  <img src="assets/meeting.jpg" width="880" alt="Assistente de reunião no notch: começar a anotar, as falas ao vivo, uma pergunta com a frase de onde saiu a resposta e as notas com resumo, tarefas e decisões">
+</p>
+
+- **Pergunte à reunião** o que alguém falou, ou use **O que perdi?**, **O que ficou pra mim?** e **O que foi decidido?**. A resposta vem com as frases de onde saiu.
+- **Notas prontas no fim:** resumo, decisões, tarefas com dono e prazo, e o que ficou em aberto.
+- **Só ouve quando você manda.** Nada é gravado: o som vira texto no próprio Mac, e o texto fica nele até você apagar. Avise quem está na conversa.
+- Precisa do **macOS 26** ou mais novo. O resumo e as respostas usam a Apple Intelligence e podem errar.
 
 ## O notch vira o HUD do Mac
 
 | | O que aparece no notch | Padrão |
 |---|---|---|
-| **Volume e brilho** | HUD preto colado no notch: ícone à esquerda da câmera, % à direita e a barra embaixo, com degradê e brilho suave; arraste para ajustar. 4 cores (Azul, Verde, Amarelo, Vermelho), uma para cada | desligado (pede **Acessibilidade**) |
-| **Bateria** | ao ligar/tirar o carregador: % e tempo até encher ou restante; avisos em **20%** e **10%** | ligado |
-| **Bluetooth** | “AirPods Pro conectados · 87%” ao conectar fones e acessórios (a bateria, quando o macOS publica) | ligado |
+| **Volume e brilho** | em qualquer teclado, com a bandeja aberta e em tela cheia: ícone à esquerda da câmera, % à direita e a barra embaixo. No volume, ela ondula como uma corda; no brilho, uma luz corre por dentro. Arraste para ajustar. 4 cores (Azul, Verde, Amarelo, Vermelho), uma para cada | desligado (pede **Acessibilidade**) |
+| **Bateria** | o carregador encaixa pela lateral, e a luz enche a borda até a carga, com a % e o tempo até encher ou restante; avisos em **20%** e **10%** | ligado |
+| **Aparelhos** | fone, teclado, mouse, trackpad, controle, caixa de som, celular, tablet e relógio: cada um chega do seu jeito, por Bluetooth ou no cabo, com o nome e a carga (quando o macOS a conhece) | ligado |
 | **Modo Foco** | o nome e o ícone do Foco ativo, com o notch fechado e nada tocando | ligado |
 
-Tudo liga e desliga em Configurações › **Sistema**. No HUD, play/pause e a luz do teclado continuam com o macOS; o brilho vale para a tela do Mac. Se algo falhar (uma saída de som sem volume, por exemplo), a tecla volta para o macOS — o Notchbar nunca “engole” uma tecla sem fazer o que ela pede.
+Tudo liga e desliga em Configurações › **Sistema**. Play/pause e a luz do teclado continuam com o macOS, e o brilho muda na tela onde está o mouse. Com o cursor num campo de senha, o macOS não mostra as teclas a nenhum app, e o aviso é o dele. Se algo falhar, a tecla volta para o macOS — o Notchbar nunca “engole” uma tecla sem fazer o que ela pede.
 
 ## Nada atrás do notch
 
@@ -251,16 +271,16 @@ Já tem uma key (NB1 ou NB2)? Licença › cole › **Ativar** (precisa de inter
 | Permissão | Para quê | Sem ela |
 |---|---|---|
 | **Automação** (Spotify/Música) | volume do app, fila, curtir, aleatório/repetir, fonte fixa | volume do Mac e o resto do player |
-| **Acessibilidade** | HUD de volume e brilho no notch (única forma de pegar as teclas antes do macOS) | o quadrado cinza do macOS continua |
-| **Bluetooth** (o macOS pode perguntar) | aviso de fones/acessórios conectados e a bateria deles | sem o aviso de Bluetooth |
+| **Acessibilidade** (no macOS 27.3, **Ignorar Proteção do Sistema e dos Apps**) | volume e brilho no notch (única forma de pegar as teclas antes do macOS) e a limpeza do teclado | o quadrado cinza do macOS continua |
+| **Bluetooth** (o macOS pode perguntar) | aviso do fone, do teclado ou do mouse que você conecta, e a carga deles | sem o aviso de Bluetooth |
 | **Calendários** (acesso total — o único que o macOS 14+ oferece para ler eventos) | lembrete da próxima reunião, Entrar e a seção Hoje; **só leitura** | sem a Agenda (ou só com o Google direto) |
 | **Google** (login na página do Google, opcional) | ler os seus calendários do Google sem passar pelo macOS; **só leitura**, token no Keychain, Desconectar revoga | os calendários do Mac continuam |
-| **Microfone** | só no “Que música é essa?” (Shazam), quando você pede | sem o Shazam |
-| **Gravação de áudio** (macOS 14.2+) | só no mixer por aplicativo, no equalizador e nas barras que seguem o som — nada é gravado | sem mixer por aplicativo e sem equalizador |
+| **Microfone** | a sua voz na reunião e o “Que música é essa?” (Shazam), só quando você pede | a reunião sai sem a sua voz; sem o Shazam |
+| **Gravação de áudio** (macOS 14.2+) | só no mixer por aplicativo, no equalizador, nas barras que seguem o som e no que os outros falam na reunião — nada é gravado | sem mixer por aplicativo e sem equalizador; a reunião sai só com a sua voz |
 | **Pastas** (Mesa, Downloads) | capturas e downloads entrando sozinhos na Prateleira | a Prateleira continua por arrastar |
 | **Claude Code** (sem permissão do macOS) | Configurações › Agentes › Instalar: um script local e as linhas do Notchbar no `~/.claude/settings.json` | sem os agentes no notch |
 
-- Nada de conta nem analytics. Rede: a checagem diária de atualização (um arquivo estático neste repositório), a confirmação da licença (só a key, um código do Mac — um hash —, o nome do Mac e a versão do app), com as letras ligadas a busca no LRCLIB (artista, título, álbum e duração) e, se você conectar o Google, as leituras do Google Agenda em seu nome — nada disso passa pela BigHeadStudios. Política completa: [privacidade](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/PRIVACY.md).
+- Nada de conta nem analytics. Rede: a checagem diária de atualização (um arquivo estático neste repositório), a confirmação da licença (só a key, um código do Mac — um hash —, o nome do Mac e a versão do app), com as letras ligadas a busca no LRCLIB (artista, título, álbum e duração), a capa da faixa quando a fonte é o Spotify, o idioma do assistente de reunião (baixado da Apple, quando você pede), o Shazam e a compra (só quando você usa) e, se você conectar o Google, as leituras do Google Agenda em seu nome. Política completa: [privacidade](https://www.bigheadstudios.com.br/notchbar/privacidade.html).
 
 ## Todas as versões
 
@@ -269,7 +289,8 @@ Cada versão continua disponível para download, com as suas notas. O app avisa 
 <!-- VERSIONS:START -->
 | Versão | Data | Download | Notas | SHA-256 |
 |---|---|---|---|---|
-| **2.4.0** **(atual)** | 24/12/2026 | [Notchbar-2.4.0.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.4.0.dmg) | [v2.4.0](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.4.0.md) | `1b5d644ae252…` |
+| **2.5.0** **(atual)** | 24/12/2026 | [Notchbar-2.5.0.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.5.0.dmg) | [v2.5.0](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.5.0.md) | `cf1aea550136…` |
+| **2.4.0** | 24/12/2026 | [Notchbar-2.4.0.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.4.0.dmg) | [v2.4.0](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.4.0.md) | `1b5d644ae252…` |
 | **2.3.0** | 23/12/2026 | [Notchbar-2.3.0.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.3.0.dmg) | [v2.3.0](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.3.0.md) | `67754e08a584…` |
 | **2.2.0** | 22/12/2026 | [Notchbar-2.2.0.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.2.0.dmg) | [v2.2.0](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.2.0.md) | `0bac3bc3a4d7…` |
 | **2.1.0** | 21/12/2026 | [Notchbar-2.1.0.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.1.0.dmg) | [v2.1.0](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.1.0.md) | `656fc0b5e9d5…` |

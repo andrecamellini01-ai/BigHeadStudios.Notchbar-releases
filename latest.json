@@ -1,7 +1,7 @@
 {
-  "version": "2.4.0",
-  "build": 27,
-  "url": "https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.4.0.dmg",
-  "sha256": "1b5d644ae252e32b87b499ca9989fd06701b82cb94df31a339fd941271cb6618",
-  "notes": "https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.4.0.md"
+  "version": "2.5.0",
+  "build": 28,
+  "url": "https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.5.0.dmg",
+  "sha256": "cf1aea550136d0dcd12be016bf69dce1251fe53cd52bd24afa7a337391c786f2",
+  "notes": "https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.5.0.md"
 }
