@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-2.3.0-17161A?style=flat-square">
+  <img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-2.4.0-17161A?style=flat-square">
   <img alt="macOS 13 ou mais novo" src="https://img.shields.io/badge/macOS-13%2B-17161A?style=flat-square">
   <img alt="Apple Silicon e Intel" src="https://img.shields.io/badge/Apple_Silicon_%2B_Intel-universal-17161A?style=flat-square">
   <img alt="Teste grátis de 48 horas" src="https://img.shields.io/badge/teste-48h_grátis-17161A?style=flat-square">
@@ -34,25 +34,31 @@
 ---
 
 <!-- NEWS:START -->
-## Novidades da 2.3.0
+## Novidades da 2.4.0
 
-Um volume para cada aplicativo, direto no notch.
+Um assistente de reunião no notch, e um tour de 1 minuto para começar.
 
 #### Novidades
-- **Mixer de som.** A seção Som abre com um fader para o volume geral, um para os alertas do macOS e um para cada aplicativo que tocar, com porcentagem e botão de mudo. Dois cliques no fader voltam a 100%, e o volume de cada aplicativo fica guardado. Precisa do macOS 14.2 ou mais novo.
-- **Mixer · Equalizador.** O equalizador continua na mesma seção, na aba ao lado. Os dois funcionam juntos.
+- **Assistente de reunião.** Clique em Começar a anotar e o Notchbar escreve a conversa ao vivo, separando você dos outros. Funciona com Zoom, Meet, Teams, FaceTime, WhatsApp e qualquer chamada que toque no Mac, e também com todos na mesma sala. Precisa do macOS 26 ou mais novo.
+- **Converse com a reunião.** Pergunte o que alguém falou, ou use O que perdi?, O que ficou pra mim? e O que foi decidido?. A resposta vem com as frases de onde saiu.
+- **Notas prontas no fim.** Resumo, decisões, tarefas com dono e prazo, e o que ficou em aberto. Dá para copiar, renomear, guardar na Prateleira e voltar a elas depois.
+- **A novidade, passo a passo.** Quem atualiza recebe um convite no notch: quatro passos com uma reunião de exemplo que anda sozinha, sem ouvir nada. Para ver de novo: Configurações › Geral › Novidade da versão 2.4.
+- **Tour de 1 minuto.** Na primeira abertura, o próprio notch mostra os gestos, e você escolhe o que aparece nele. Para ver de novo: Configurações › Geral › Fazer o tour.
 
 #### Correções
-- Com um agente trabalhando, clicar no notch volta a abrir a bandeja.
-- Em fones e placas de som com microfone no mesmo aparelho, o equalizador usa só o som do Mac, nunca o microfone.
-- Saídas mono tocam os dois lados da música.
+- Trocar para uma seção mais baixa não fecha mais a bandeja.
+- Rolar em cima da barra passa por todas as seções, sem precisar mexer o mouse.
+- O aviso de microfone em uso mostra o app certo também quando a chamada é no Safari.
+- Configurações › Sobre e Permissões dizem exatamente o que cada função lê e o que sai do Mac.
 
 #### Notas
-- Na primeira vez que você mexer no volume de um aplicativo, o macOS pede a permissão “Gravação de Áudio”. Nada é gravado nem sai do Mac.
-- Ao sair do Notchbar, todos os aplicativos voltam a 100%. Os volumes guardados voltam quando ele abre.
+- O assistente só ouve quando você manda. Nada é gravado: o som vira texto no próprio Mac, e o texto fica nele até você apagar. Avise quem está na conversa.
+- Quando várias pessoas falam na chamada, todas aparecem como Reunião. Clique no nome para dizer quem falou.
+- O resumo e as respostas usam a Apple Intelligence e podem errar. Sem ela, a conversa e as tarefas continuam saindo.
+- Conversa em outro idioma: o macOS baixa o ditado dele uma vez, em Configurações › Reunião.
 - Nada muda na licença. Quem já comprou recebe esta versão.
 
-<sub>[Notas completas](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.3.0.md) · [Todas as versões](#todas-as-versões)</sub>
+<sub>[Notas completas](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.4.0.md) · [Todas as versões](#todas-as-versões)</sub>
 <!-- NEWS:END -->
 
 ## Escondido no notch. Vivo quando você precisa.
@@ -263,7 +269,8 @@ Cada versão continua disponível para download, com as suas notas. O app avisa 
 <!-- VERSIONS:START -->
 | Versão | Data | Download | Notas | SHA-256 |
 |---|---|---|---|---|
-| **2.3.0** **(atual)** | 23/12/2026 | [Notchbar-2.3.0.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.3.0.dmg) | [v2.3.0](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.3.0.md) | `67754e08a584…` |
+| **2.4.0** **(atual)** | 24/12/2026 | [Notchbar-2.4.0.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.4.0.dmg) | [v2.4.0](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.4.0.md) | `1b5d644ae252…` |
+| **2.3.0** | 23/12/2026 | [Notchbar-2.3.0.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.3.0.dmg) | [v2.3.0](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.3.0.md) | `67754e08a584…` |
 | **2.2.0** | 22/12/2026 | [Notchbar-2.2.0.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.2.0.dmg) | [v2.2.0](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.2.0.md) | `0bac3bc3a4d7…` |
 | **2.1.0** | 21/12/2026 | [Notchbar-2.1.0.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.1.0.dmg) | [v2.1.0](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.1.0.md) | `656fc0b5e9d5…` |
 | **2.0.7** | 31/10/2026 | [Notchbar-2.0.7.dmg](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/raw/main/versions/Notchbar-2.0.7.dmg) | [v2.0.7](https://github.com/andrecamellini01-ai/BigHeadStudios.Notchbar-releases/blob/main/release-notes/v2.0.7.md) | `6b3712b50299…` |
